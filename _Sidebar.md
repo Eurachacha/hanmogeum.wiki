@@ -3,7 +3,7 @@
 - [팀문화](https://github.com/Eurachacha/hanmogeum/wiki/1.-%ED%8C%80%EB%AC%B8%ED%99%94)
 
 ## 기획 문서
-- [피그마]()
+- [피그마](https://github.com/Eurachacha/hanmogeum/wiki/%ED%99%94%EB%A9%B4-%ED%94%BC%EA%B7%B8%EB%A7%88-%EB%94%94%EC%9E%90%EC%9D%B8)
 
 ## 팀 컨벤션
 - [Git Branch 전략](https://github.com/Eurachacha/hanmogeum/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)

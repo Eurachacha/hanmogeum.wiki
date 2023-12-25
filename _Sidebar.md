@@ -12,7 +12,6 @@
 - [커밋 컨벤션](https://github.com/Eurachacha/hanmogeum/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [코드 컨벤션](https://github.com/Eurachacha/hanmogeum/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-## 트러블 슈팅 문서
 
 ## 템플릿
 - [Git 템플릿](https://github.com/Eurachacha/hanmogeum/wiki/%ED%85%9C%ED%94%8C%EB%A6%BF)

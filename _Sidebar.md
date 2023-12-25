@@ -3,7 +3,7 @@
 - [화면 구조](https://github.com/Eurachacha/hanmogeum/wiki/%08%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B5%AC%EC%84%B1)
 
 ## 기획 문서
-- [화면 설계](https://github.com/Eurachacha/hanmogeum/wiki/Figma-%ED%99%94%EB%A9%B4-%EB%94%94%EC%9E%90%EC%9D%B8)
+- [화면 설계](https://github.com/Eurachacha/hanmogeum/wiki/Figma-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%94%94%EC%9E%90%EC%9D%B8-%EC%84%A4%EA%B3%84)
 
 ## 팀 컨벤션
 - [Git Branch 전략](https://github.com/Eurachacha/hanmogeum/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)

@@ -1,5 +1,6 @@
 ## 🍵 으라茶茶
 - [팀문화](https://github.com/Eurachacha/hanmogeum/wiki/%ED%8C%80%EB%AC%B8%ED%99%94)
+- [페르소나](https://github.com/Eurachacha/hanmogeum/wiki/%ED%8E%98%EB%A5%B4%EC%86%8C%EB%82%98)
 - [화면 구조](https://github.com/Eurachacha/hanmogeum/wiki/%08%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B5%AC%EC%84%B1)
 
 ## 기획 문서

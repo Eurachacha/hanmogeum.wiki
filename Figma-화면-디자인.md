@@ -3,10 +3,9 @@
 
 ### 페이지 구성
 
-
 | 맞춤 차 찾기|
 | - |
-| <img src="https://github.com/Eurachacha/hanmogeum/assets/36308113/fb741af9-dc80-454c-8d64-298419935c24" width="400"> |
+| <img src="https://github.com/Eurachacha/hanmogeum/assets/36308113/83ac1c47-6860-4f78-8d2e-692038ba78dc" width="400"> |
 
 | 상품 구매 | 장바구니 |
 | - | - |
